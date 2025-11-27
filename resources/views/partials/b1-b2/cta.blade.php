@@ -1,0 +1,67 @@
+<!-- CTA Section -->
+<section class="py-5" style="background: linear-gradient(135deg, #ffc107 0%, #ff9800 100%);">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-8 text-white">
+                <h2 class="display-5 fw-bold mb-3">Ready to Visit the United States?</h2>
+                <p class="lead mb-4">The B-1/B-2 visitor visa is your gateway to exploring America for business or pleasure. Our experienced consultants guide you through every step: DS-160 completion, interview preparation, and documentation review. We help you present the strongest possible case to demonstrate your ties to your home country and genuine travel purpose.</p>
+                <div class="d-flex gap-3 flex-wrap">
+                    <div class="d-flex align-items-center">
+                        <i class="bi bi-check-circle-fill me-2" style="font-size: 1.5rem;"></i>
+                        <span>DS-160 Assistance</span>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <i class="bi bi-check-circle-fill me-2" style="font-size: 1.5rem;"></i>
+                        <span>Document Review</span>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <i class="bi bi-check-circle-fill me-2" style="font-size: 1.5rem;"></i>
+                        <span>Interview Coaching</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+                <a href="{{ route('contactus') }}#calendar" class="btn btn-dark btn-lg px-5 py-3">
+                    <i class="bi bi-calendar-check me-2"></i>Free Consultation
+                </a>
+                <p class="text-white-50 small mt-2 mb-0">Tourism & business visa experts • High approval rates</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Trust Indicators -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row text-center g-4">
+            <div class="col-md-3">
+                <div class="trust-indicator">
+                    <i class="bi bi-airplane-fill text-warning mb-3" style="font-size: 3rem;"></i>
+                    <h4 class="fw-bold">Tourism & Business</h4>
+                    <p class="text-muted">Visit U.S. for pleasure or work</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="trust-indicator">
+                    <i class="bi bi-arrow-repeat text-warning mb-3" style="font-size: 3rem;"></i>
+                    <h4 class="fw-bold">Multiple Entry</h4>
+                    <p class="text-muted">10-year validity typical</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="trust-indicator">
+                    <i class="bi bi-clock-history text-warning mb-3" style="font-size: 3rem;"></i>
+                    <h4 class="fw-bold">Up to 6 Months</h4>
+                    <p class="text-muted">Per visit stay duration</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="trust-indicator">
+                    <i class="bi bi-star-fill text-warning mb-3" style="font-size: 3rem;"></i>
+                    <h4 class="fw-bold">Expert Guidance</h4>
+                    <p class="text-muted">B-1/B-2 specialists</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

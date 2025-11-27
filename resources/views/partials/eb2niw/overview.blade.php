@@ -92,7 +92,7 @@
                     <div class="ms-3">
                         <p class="mb-0">
                             <strong>Flexible:</strong> Works alongside H-1B and
-                            <a href="{{ route('o1avisa') }}" class="text-secondary">O-1A options</a>, when suitable
+                            <a href="{{ route('o1a-visa') }}" class="text-secondary">O-1A options</a>, when suitable
                         </p>
                     </div>
                 </div>

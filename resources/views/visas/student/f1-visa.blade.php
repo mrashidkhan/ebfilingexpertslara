@@ -1,0 +1,12 @@
+@extends('layouts.app')
+@section('content')
+@include('partials.f1.hero')
+@include('partials.f1.overview')
+@include('partials.f1.eligibility')
+@include('partials.f1.process')
+@include('partials.f1.documents')
+@include('partials.f1.work-opportunities')
+@include('partials.f1.faq')
+@include('partials.f1.cta')
+@include('partials.f1.related-visas')
+@endsection

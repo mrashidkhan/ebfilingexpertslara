@@ -34,11 +34,10 @@
 <!-- Navbar Start -->
 <div class="container-fluid nav-bar p-0">
     <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 px-lg-5 py-3 py-lg-0">
-        <a href="{{ route('home') }}" class="navbar-brand p-0">
-            <h1 class="display-5 text-secondary m-0">
-                <img src="{{ asset('img/logo.png') }}" class="img-fluid" alt="EB Filing Experts">
-            </h1>
-        </a>
+        <a href="{{ route('home') }}" >
+    <img src="{{ asset('img/logo1.jpg') }}" alt="EB Filing Experts" style="height: 80px; width: auto; max-width: 300px;">
+</a>
+
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
             <span class="fa fa-bars"></span>
         </button>
@@ -55,8 +54,8 @@
                     </a>
                     <div class="dropdown-menu m-0">
                         <a href="{{ route('eb1a-visa') }}" class="dropdown-item {{ Request::routeIs('eb1a-visa') ? 'active' : '' }}">EB1 Visa (Green Card)</a>
-                        <a href="{{ route('o1avisa') }}" class="dropdown-item {{ Request::routeIs('o1avisa') ? 'active' : '' }}">O1A (Work Visa)</a>
-                        <a href="{{ route('eb2-niw') }}" class="dropdown-item {{ Request::routeIs('eb2-niw') ? 'active' : '' }}">EB2-NIW (Green Card)</a>
+                        <a href="{{ route('o1a-visa') }}" class="dropdown-item {{ Request::routeIs('o1avisa') ? 'active' : '' }}">O1A (Work Visa)</a>
+                        <a href="{{ route('eb2niw-visa') }}" class="dropdown-item {{ Request::routeIs('eb2-niw') ? 'active' : '' }}">EB2-NIW (Green Card)</a>
                     </div>
                 </div>
 
@@ -73,6 +72,7 @@
                                 <a href="{{ route('h1b-visa') }}" class="dropdown-item">H1B Visa</a>
                                 <a href="{{ route('l1-visa') }}" class="dropdown-item">L1 Visa</a>
                                 <a href="{{ route('tn-visa') }}" class="dropdown-item">TN Visa</a>
+                                <a href="{{ route('h2a-visa') }}" class="dropdown-item">H2A Visa</a>
                                 <a href="{{ route('h2b-visa') }}" class="dropdown-item">H2B Visa</a>
                                 <a href="{{ route('e3-visa') }}" class="dropdown-item">E3 Visa</a>
                             </div>
@@ -90,7 +90,7 @@
                                 <h6 class="dropdown-header">Business & Investor</h6>
                                 <a href="{{ route('e2-visa') }}" class="dropdown-item">E2 Visa (Investor)</a>
                                 <a href="{{ route('e1-visa') }}" class="dropdown-item">E1 Visa (Treaty Trader)</a>
-                                <a href="{{ route('eb5-visa') }}" class="dropdown-item">EB5 Visa (Immigrant Investor)</a>
+                                <a href="{{ route('eb5-visa') }}" class="dropdown-item">EB5 Visa </a>
                             </div>
 
                             <!-- Family-Based Visas Column -->
@@ -113,17 +113,17 @@
                             <!-- Special Categories Column -->
                             <div class="col-lg-2 mb-3">
                                 <h6 class="dropdown-header">Special Categories</h6>
-                                <a href="{{ route('p1-visa') }}" class="dropdown-item">P1 Visa (Athletes/Entertainers)</a>
-                                <a href="{{ route('r1-visa') }}" class="dropdown-item">R1 Visa (Religious Workers)</a>
-                                <a href="{{ route('i-visa') }}" class="dropdown-item">I Visa (Journalists)</a>
-                                <a href="{{ route('u-visa') }}" class="dropdown-item">U Visa (Crime Victims)</a>
+                                <a href="{{ route('p1-visa') }}" class="dropdown-item">P1 Visa </a>
+                                <a href="{{ route('r1-visa') }}" class="dropdown-item">R1 Visa </a>
+                                <a href="{{ route('i-visa') }}" class="dropdown-item">I Visa </a>
+                                <a href="{{ route('u-visa') }}" class="dropdown-item">U Visa </a>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Our Story Dropdown -->
-                <div class="nav-item dropdown">
+                {{-- <div class="nav-item dropdown">
                     <a href="{{ route('our-story') }}" class="nav-link dropdown-toggle {{ Request::routeIs('our-story', 'why-choose-us', 'leadership-team') ? 'active' : '' }}" data-bs-toggle="dropdown">
                         Our Story
                     </a>
@@ -131,13 +131,15 @@
                         <a href="{{ route('why-choose-us') }}" class="dropdown-item {{ Request::routeIs('why-choose-us') ? 'active' : '' }}">Why Choose Us?</a>
                         <a href="{{ route('leadership-team') }}" class="dropdown-item {{ Request::routeIs('leadership-team') ? 'active' : '' }}">Leadership Team</a>
                     </div>
-                </div>
+                </div> --}}
 
                 <!-- Testimonials -->
                 {{-- <a href="{{ route('reviews') }}" class="nav-item nav-link {{ Request::routeIs('reviews') ? 'active' : '' }}">Testimonials</a> --}}
 
+                <!-- About us -->
+                <a href="{{ route('about') }}" class="nav-item nav-link {{ Request::routeIs('reviews') ? 'active' : '' }}">About Us</a>
                 <!-- Resources Dropdown -->
-                <div class="nav-item dropdown">
+                {{-- <div class="nav-item dropdown">
                     <a href="#" class="nav-link dropdown-toggle {{ Request::routeIs('blog', 'faqs') ? 'active' : '' }}" data-bs-toggle="dropdown">
                         Resources
                     </a>
@@ -145,7 +147,7 @@
                         <a href="{{ route('blog') }}" class="dropdown-item {{ Request::routeIs('blog') ? 'active' : '' }}">Blog</a>
                         <a href="{{ route('faqs') }}" class="dropdown-item {{ Request::routeIs('faqs') ? 'active' : '' }}">FAQ's</a>
                     </div>
-                </div>
+                </div> --}}
 
                 <!-- Contact Us -->
                 <a href="{{ route('contactus') }}" class="nav-item nav-link {{ Request::routeIs('contactus') ? 'active' : '' }}">Contact Us</a>

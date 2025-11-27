@@ -11,6 +11,6 @@
 @include('partials.eb2niw.criteria')
 @include('partials.eb2niw.services')
 @include('partials.eb2niw.cta')
-@include('partials.testimonials')
+{{-- @include('partials.testimonials') --}}
 
 @endsection

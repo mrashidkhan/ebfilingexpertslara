@@ -100,8 +100,8 @@
                     <h5 class="mb-3"><i class="fas fa-exclamation-triangle me-2"></i>Important: No Lottery? Consider These Alternatives</h5>
                     <p class="mb-2">If you're not selected in the H1B lottery, consider these cap-exempt or alternative options:</p>
                     <ul class="mb-0">
-                        <li><a href="{{ route('o1avisa') }}" class="alert-link">O1A Visa</a> - No cap, no lottery, for extraordinary ability professionals</li>
-                        <li><a href="{{ route('eb2-niw') }}" class="alert-link">EB2-NIW</a> - Direct path to green card without employer sponsorship</li>
+                        <li><a href="{{ route('o1a-visa') }}" class="alert-link">O1A Visa</a> - No cap, no lottery, for extraordinary ability professionals</li>
+                        <li><a href="{{ route('eb2niw-visa') }}" class="alert-link">EB2-NIW</a> - Direct path to green card without employer sponsorship</li>
                         <li>Cap-exempt H1B positions at universities, non-profit research organizations, or government research institutions</li>
                         <li><a href="{{ route('l1-visa') }}" class="alert-link">L1 Visa</a> - For intracompany transfers</li>
                     </ul>

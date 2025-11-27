@@ -13,6 +13,6 @@
 @include('partials.o1a.why-choose-us')
 @include('partials.o1a.process')
 @include('partials.o1a.cta')
-@include('partials.testimonials')
+
 
 @endsection

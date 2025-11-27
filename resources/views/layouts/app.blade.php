@@ -3,10 +3,19 @@
 
 <head>
     <meta charset="utf-8">
-    <title>@yield('title', 'Travisa - Visa & Immigration')</title>
+    <title>@yield('title', 'EB Filing Experts ')</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="@yield('keywords', '')" name="keywords">
     <meta content="@yield('description', '')" name="description">
+
+    <!-- Favicon Configuration -->
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('img/favicon/apple-touch-icon.png') }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('img/favicon/favicon-32x32.png') }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('img/favicon/favicon-16x16.png') }}">
+    <link rel="manifest" href="{{ asset('img/favicon/site.webmanifest') }}">
+    <link rel="shortcut icon" href="{{ asset('img/favicon/favicon.ico') }}">
+    <meta name="theme-color" content="#667eea">
+
 
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">

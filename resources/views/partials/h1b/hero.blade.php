@@ -9,7 +9,7 @@
                     <a href="{{ route('contactus') }}" class="btn btn-primary border-secondary rounded-pill text-white py-3 px-5 me-3 mb-3">
                         Schedule Consultation <i class="fas fa-arrow-right ms-2"></i>
                     </a>
-                    <a href="{{ route('o1avisa') }}" class="btn btn-light border-secondary rounded-pill py-3 px-5 mb-3">
+                    <a href="{{ route('o1a-visa') }}" class="btn btn-light border-secondary rounded-pill py-3 px-5 mb-3">
                         Explore O1A Alternative
                     </a>
                 </div>

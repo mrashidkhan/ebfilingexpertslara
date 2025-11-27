@@ -43,8 +43,8 @@ Route::post('/contact', [ContactController::class, 'submit'])->name('contact.sub
 
 // Main Services (EB1A, O1A, EB2-NIW)
 Route::get('/eb1a-visa', [VisaController::class, 'eb1aVisa'])->name('eb1a-visa');
-Route::get('/o1a-visa', [VisaController::class, 'o1avisa'])->name('o1avisa');
-Route::get('/eb2-niw', [VisaController::class, 'eb2niw'])->name('eb2-niw');
+Route::get('/o1a-visa', [VisaController::class, 'o1avisa'])->name('o1a-visa');
+Route::get('/eb2-niw', [VisaController::class, 'eb2niw'])->name('eb2niw-visa');
 
 // Work Visas Category
 Route::prefix('work-visas')->group(function () {
@@ -52,6 +52,7 @@ Route::prefix('work-visas')->group(function () {
     Route::get('/h1b', [VisaController::class, 'h1bVisa'])->name('h1b-visa');
     Route::get('/l1', [VisaController::class, 'l1Visa'])->name('l1-visa');
     Route::get('/tn', [VisaController::class, 'tnVisa'])->name('tn-visa');
+    Route::get('/h2a', [VisaController::class, 'h2aVisa'])->name('h2a-visa');
     Route::get('/h2b', [VisaController::class, 'h2bVisa'])->name('h2b-visa');
     Route::get('/e3', [VisaController::class, 'e3Visa'])->name('e3-visa');
 });

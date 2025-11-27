@@ -32,7 +32,7 @@
                         <li>Unlimited extensions</li>
                         <li>Work for multiple employers</li>
                     </ul>
-                    <a href="{{ route('o1avisa') }}" class="btn btn-primary rounded-pill">Learn More <i class="fas fa-arrow-right ms-2"></i></a>
+                    <a href="{{ route('o1a-visa') }}" class="btn btn-primary rounded-pill">Learn More <i class="fas fa-arrow-right ms-2"></i></a>
                 </div>
             </div>
 
@@ -56,7 +56,7 @@
                         <li>Can self-petition</li>
                         <li>Works with H1B status</li>
                     </ul>
-                    <a href="{{ route('eb2-niw') }}" class="btn btn-success rounded-pill">Learn More <i class="fas fa-arrow-right ms-2"></i></a>
+                    <a href="{{ route('eb2niw-visa') }}" class="btn btn-success rounded-pill">Learn More <i class="fas fa-arrow-right ms-2"></i></a>
                 </div>
             </div>
 

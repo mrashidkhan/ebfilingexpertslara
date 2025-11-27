@@ -6,122 +6,75 @@
 
 @include('partials.carousel')
 
-<!-- About Start -->
-<div class="container-fluid py-5">
-    <div class="container pt-5">
-        <div class="row g-5">
-            <div class="col-xl-5 wow fadeInLeft" data-wow-delay="0.1s">
-                <div class="bg-light rounded">
-                    <img src="{{ asset('img/about-2.png') }}" class="img-fluid w-100" style="margin-bottom: -7px;" alt="Image">
-                    <img src="{{ asset('img/about-3.jpg') }}" class="img-fluid w-100 border-bottom border-5 border-primary" style="border-top-right-radius: 300px; border-top-left-radius: 300px;" alt="Image">
-                </div>
-            </div>
-            <div class="col-xl-7 wow fadeInRight" data-wow-delay="0.3s">
-                <h5 class="sub-title pe-3">About the company</h5>
-                <h1 class="display-5 mb-4">We're Trusted Immigration Consultant Agency.</h1>
-                <p class="mb-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt architecto consectetur iusto perferendis blanditiis assumenda dignissimos, commodi fuga culpa earum explicabo libero sint est mollitia saepe! Sequi asperiores rerum nemo!</p>
-                <div class="row gy-4 align-items-center">
-                    <div class="col-12 col-sm-6 d-flex align-items-center">
-                        <i class="fas fa-map-marked-alt fa-3x text-secondary"></i>
-                        <h5 class="ms-4">Best Immigration Resources</h5>
-                    </div>
-                    <div class="col-12 col-sm-6 d-flex align-items-center">
-                        <i class="fas fa-passport fa-3x text-secondary"></i>
-                        <h5 class="ms-4">Return Visas Available</h5>
-                    </div>
-                    <div class="col-4 col-md-3">
-                        <div class="bg-light text-center rounded p-3">
-                            <div class="mb-2">
-                                <i class="fas fa-ticket-alt fa-4x text-primary"></i>
-                            </div>
-                            <h1 class="display-5 fw-bold mb-2">34</h1>
-                            <p class="text-muted mb-0">Years of Experience</p>
-                        </div>
-                    </div>
-                    <div class="col-8 col-md-9">
-                        <div class="mb-5">
-                            <p class="text-primary h6 mb-3"><i class="fa fa-check-circle text-secondary me-2"></i> Offer 100 % Genuine Assistance</p>
-                            <p class="text-primary h6 mb-3"><i class="fa fa-check-circle text-secondary me-2"></i> It's Faster & Reliable Execution</p>
-                            <p class="text-primary h6 mb-3"><i class="fa fa-check-circle text-secondary me-2"></i> Accurate & Expert Advice</p>
-                        </div>
-                        <div class="d-flex flex-wrap">
-                            <div id="phone-tada" class="d-flex align-items-center justify-content-center me-4">
-                                <a href="" class="position-relative wow tada" data-wow-delay=".9s">
-                                    <i class="fa fa-phone-alt text-primary fa-3x"></i>
-                                    <div class="position-absolute" style="top: 0; left: 25px;">
-                                        <span><i class="fa fa-comment-dots text-secondary"></i></span>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="d-flex flex-column justify-content-center">
-                                <span class="text-primary">Have any questions?</span>
-                                <span class="text-secondary fw-bold fs-5" style="letter-spacing: 2px;">Free: +0123 456 7890</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-<!-- About End -->
+@include('partials.about')
 
 <!-- Counter Facts Start -->
-<div class="container-fluid counter-facts py-5">
+<div class="container-fluid counter-facts py-5" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
     <div class="container py-5">
+        <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+            <h5 class="sub-title text-primary">EB Filing Experts By Numbers</h5>
+            <h1 class="display-5 mb-0">Proven Track Record of Success</h1>
+        </div>
         <div class="row g-4">
+            <!-- Counter 1: Successful EB Cases -->
             <div class="col-12 col-sm-6 col-md-6 col-xl-3 wow fadeInUp" data-wow-delay="0.1s">
-                <div class="counter">
-                    <div class="counter-icon">
-                        <i class="fas fa-passport"></i>
+                <div class="counter h-100" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 15px; box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3); transition: transform 0.3s ease;">
+                    <div class="counter-icon mb-3">
+                        <i class="fas fa-certificate" style="font-size: 3.5rem; color: #fff;"></i>
                     </div>
-                    <div class="counter-content">
-                        <h3>Visa Categories</h3>
+                    <div class="counter-content text-white">
+                        <h3 class="text-white mb-3">Successful EB Cases</h3>
                         <div class="d-flex align-items-center justify-content-center">
-                            <span class="counter-value" data-toggle="counter-up">31</span>
-                            <h4 class="text-secondary mb-0" style="font-weight: 600; font-size: 25px;">+</h4>
+                            <span class="counter-value text-white" data-toggle="counter-up" style="font-size: 3rem; font-weight: 700;">500</span>
+                            <h4 class="text-white mb-0 ms-2" style="font-weight: 600; font-size: 2rem;">+</h4>
                         </div>
                     </div>
                 </div>
             </div>
+
+            <!-- Counter 2: EB-1A Approvals -->
             <div class="col-12 col-sm-6 col-md-6 col-xl-3 wow fadeInUp" data-wow-delay="0.3s">
-                <div class="counter">
-                    <div class="counter-icon">
-                        <i class="fas fa-users"></i>
+                <div class="counter h-100" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 15px; box-shadow: 0 10px 30px rgba(245, 87, 108, 0.3); transition: transform 0.3s ease;">
+                    <div class="counter-icon mb-3">
+                        <i class="fas fa-star" style="font-size: 3.5rem; color: #fff;"></i>
                     </div>
-                    <div class="counter-content">
-                        <h3>Team Members</h3>
+                    <div class="counter-content text-white">
+                        <h3 class="text-white mb-3">EB-1A Approvals</h3>
                         <div class="d-flex align-items-center justify-content-center">
-                            <span class="counter-value" data-toggle="counter-up">377</span>
-                            <h4 class="text-secondary mb-0" style="font-weight: 600; font-size: 25px;">+</h4>
+                            <span class="counter-value text-white" data-toggle="counter-up" style="font-size: 3rem; font-weight: 700;">95</span>
+                            <h4 class="text-white mb-0 ms-2" style="font-weight: 600; font-size: 2rem;">%</h4>
                         </div>
                     </div>
                 </div>
             </div>
+
+            <!-- Counter 3: EB-2 NIW Success Rate -->
             <div class="col-12 col-sm-6 col-md-6 col-xl-3 wow fadeInUp" data-wow-delay="0.5s">
-                <div class="counter">
-                    <div class="counter-icon">
-                        <i class="fas fa-user-check"></i>
+                <div class="counter h-100" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 15px; box-shadow: 0 10px 30px rgba(79, 172, 254, 0.3); transition: transform 0.3s ease;">
+                    <div class="counter-icon mb-3">
+                        <i class="fas fa-trophy" style="font-size: 3.5rem; color: #fff;"></i>
                     </div>
-                    <div class="counter-content">
-                        <h3>Visa Process</h3>
+                    <div class="counter-content text-white">
+                        <h3 class="text-white mb-3">EB-2 NIW Success</h3>
                         <div class="d-flex align-items-center justify-content-center">
-                            <span class="counter-value" data-toggle="counter-up">4.9</span>
-                            <h4 class="text-secondary mb-0" style="font-weight: 600; font-size: 25px;">K</h4>
+                            <span class="counter-value text-white" data-toggle="counter-up" style="font-size: 3rem; font-weight: 700;">92</span>
+                            <h4 class="text-white mb-0 ms-2" style="font-weight: 600; font-size: 2rem;">%</h4>
                         </div>
                     </div>
                 </div>
             </div>
+
+            <!-- Counter 4: Client Satisfaction -->
             <div class="col-12 col-sm-6 col-md-6 col-xl-3 wow fadeInUp" data-wow-delay="0.7s">
-                <div class="counter">
-                    <div class="counter-icon">
-                        <i class="fas fa-heart"></i>
+                <div class="counter h-100" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); border-radius: 15px; box-shadow: 0 10px 30px rgba(67, 233, 123, 0.3); transition: transform 0.3s ease;">
+                    <div class="counter-icon mb-3">
+                        <i class="fas fa-heart" style="font-size: 3.5rem; color: #fff;"></i>
                     </div>
-                    <div class="counter-content">
-                        <h3>Success Rates</h3>
+                    <div class="counter-content text-white">
+                        <h3 class="text-white mb-3">Client Satisfaction</h3>
                         <div class="d-flex align-items-center justify-content-center">
-                            <span class="counter-value" data-toggle="counter-up">98</span>
-                            <h4 class="text-secondary mb-0" style="font-weight: 600; font-size: 25px;">%</h4>
+                            <span class="counter-value text-white" data-toggle="counter-up" style="font-size: 3rem; font-weight: 700;">98</span>
+                            <h4 class="text-white mb-0 ms-2" style="font-weight: 600; font-size: 2rem;">%</h4>
                         </div>
                     </div>
                 </div>
@@ -129,74 +82,213 @@
         </div>
     </div>
 </div>
+
+<style>
+.counter {
+    padding: 40px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.counter:hover {
+    transform: translateY(-10px);
+}
+
+.counter::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    transition: left 0.5s ease;
+}
+
+.counter:hover::before {
+    left: 100%;
+}
+
+.counter-icon {
+    animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.counter-value {
+    display: inline-block;
+    animation: countUp 2s ease-out;
+}
+
+@keyframes countUp {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .counter-value {
+        font-size: 2.5rem !important;
+    }
+
+    .counter h3 {
+        font-size: 1rem;
+    }
+}
+</style>
 <!-- Counter Facts End -->
 
 @include('partials.services')
 
 <!-- Features Start -->
-<div class="container-fluid features overflow-hidden py-5">
+<div class="container-fluid features overflow-hidden py-5" style="background: linear-gradient(135deg, #f8f9fa 0%, #e3f2fd 100%);">
     <div class="container">
         <div class="section-title text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
             <div class="sub-style">
-                <h5 class="sub-title text-primary px-3">Why Choose Us</h5>
+                <h5 class="sub-title text-primary px-3">Why Choose EB Filing Experts</h5>
             </div>
-            <h1 class="display-5 mb-4">Offer Tailor Made Services That Our Client Requires</h1>
-            <p class="mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat deleniti amet at atque sequi quibusdam cumque itaque repudiandae temporibus, eius nam mollitia voluptas maxime veniam necessitatibus saepe in ab? Repellat!</p>
+            <h1 class="display-5 mb-4">Your Success is Our Priority</h1>
+            <p class="mb-0">EB Filing Experts delivers strategic, personalized immigration solutions for professionals seeking U.S. permanent residency. Our specialized focus on Employment-Based green cards, combined with deep understanding of USCIS requirements, ensures your petition is positioned for success from day one.</p>
         </div>
         <div class="row g-4 justify-content-center text-center">
+            <!-- Feature 1: EB Visa Specialization -->
             <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.1s">
-                <div class="feature-item text-center p-4">
-                    <div class="feature-icon p-3 mb-4">
-                        <i class="fas fa-dollar-sign fa-4x text-primary"></i>
+                <div class="feature-item text-center p-4 h-100" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 20px; box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3); transition: all 0.3s ease;">
+                    <div class="feature-icon p-3 mb-4" style="background: rgba(255, 255, 255, 0.2); border-radius: 15px; display: inline-block;">
+                        <i class="fas fa-certificate fa-4x text-white"></i>
                     </div>
                     <div class="feature-content d-flex flex-column">
-                        <h5 class="mb-3">Cost-Effective</h5>
-                        <p class="mb-3">Dolor, sit amet consectetur adipisicing elit. Soluta inventore cum accusamus,</p>
-                        <a class="btn btn-secondary rounded-pill" href="#">Read More<i class="fas fa-arrow-right ms-2"></i></a>
+                        <h5 class="mb-3 text-white fw-bold">EB Visa Specialists</h5>
+                        <p class="mb-3 text-white">Exclusive focus on Employment-Based green cards. Deep expertise in EB-1A, EB-2 NIW, and EB-5 petitions ensures strategic case development.</p>
+                        <a class="btn btn-light rounded-pill mt-auto" href="{{ route('about') }}" style="font-weight: 600;">Learn More<i class="fas fa-arrow-right ms-2"></i></a>
                     </div>
                 </div>
             </div>
+
+            <!-- Feature 2: Personalized Strategy -->
             <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.3s">
-                <div class="feature-item text-center p-4">
-                    <div class="feature-icon p-3 mb-4">
-                        <i class="fas fa-user-shield fa-4x text-primary"></i>
+                <div class="feature-item text-center p-4 h-100" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 20px; box-shadow: 0 10px 30px rgba(245, 87, 108, 0.3); transition: all 0.3s ease;">
+                    <div class="feature-icon p-3 mb-4" style="background: rgba(255, 255, 255, 0.2); border-radius: 15px; display: inline-block;">
+                        <i class="fas fa-chess-knight fa-4x text-white"></i>
                     </div>
                     <div class="feature-content d-flex flex-column">
-                        <h5 class="mb-3">Visa Assistance</h5>
-                        <p class="mb-3">Dolor, sit amet consectetur adipisicing elit. Soluta inventore cum accusamus,</p>
-                        <a class="btn btn-secondary rounded-pill" href="#">Read More<i class="fas fa-arrow-right ms-2"></i></a>
+                        <h5 class="mb-3 text-white fw-bold">Strategic Approach</h5>
+                        <p class="mb-3 text-white">Every case receives customized strategy development. We analyze your qualifications and build compelling evidence packages tailored to USCIS criteria.</p>
+                        <a class="btn btn-light rounded-pill mt-auto" href="{{ route('contactus') }}" style="font-weight: 600;">Get Started<i class="fas fa-arrow-right ms-2"></i></a>
                     </div>
                 </div>
             </div>
+
+            <!-- Feature 3: High Success Rate -->
             <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.5s">
-                <div class="feature-item text-center p-4">
-                    <div class="feature-icon p-3 mb-4">
-                        <i class="fas fa-thumbs-up fa-4x text-primary"></i>
+                <div class="feature-item text-center p-4 h-100" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 20px; box-shadow: 0 10px 30px rgba(79, 172, 254, 0.3); transition: all 0.3s ease;">
+                    <div class="feature-icon p-3 mb-4" style="background: rgba(255, 255, 255, 0.2); border-radius: 15px; display: inline-block;">
+                        <i class="fas fa-trophy fa-4x text-white"></i>
                     </div>
                     <div class="feature-content d-flex flex-column">
-                        <h5 class="mb-3">Trusted & Reliable</h5>
-                        <p class="mb-3">Dolor, sit amet consectetur adipisicing elit. Soluta inventore cum accusamus,</p>
-                        <a class="btn btn-secondary rounded-pill" href="#">Read More<i class="fas fa-arrow-right ms-2"></i></a>
+                        <h5 class="mb-3 text-white fw-bold">Proven Track Record</h5>
+                        <p class="mb-3 text-white">95%+ approval rate for EB-1A and EB-2 NIW cases. Our meticulous preparation and comprehensive documentation consistently deliver results.</p>
+                        <a class="btn btn-light rounded-pill mt-auto" href="{{ route('contactus') }}" style="font-weight: 600;">View Success<i class="fas fa-arrow-right ms-2"></i></a>
                     </div>
                 </div>
             </div>
+
+            <!-- Feature 4: End-to-End Support -->
             <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.7s">
-                <div class="feature-item text-center p-4">
-                    <div class="feature-icon p-3 mb-4">
-                        <i class="fab fa-pinterest fa-4x text-primary"></i>
+                <div class="feature-item text-center p-4 h-100" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); border-radius: 20px; box-shadow: 0 10px 30px rgba(67, 233, 123, 0.3); transition: all 0.3s ease;">
+                    <div class="feature-icon p-3 mb-4" style="background: rgba(255, 255, 255, 0.2); border-radius: 15px; display: inline-block;">
+                        <i class="fas fa-hands-helping fa-4x text-white"></i>
                     </div>
                     <div class="feature-content d-flex flex-column">
-                        <h5 class="mb-3">Direct Interviews</h5>
-                        <p class="mb-3">Dolor, sit amet consectetur adipisicing elit. Soluta inventore cum accusamus,</p>
-                        <a class="btn btn-secondary rounded-pill" href="#">Read More<i class="fas fa-arrow-right ms-2"></i></a>
+                        <h5 class="mb-3 text-white fw-bold">Comprehensive Support</h5>
+                        <p class="mb-3 text-white">From initial assessment to green card approval, we guide you through every step. Transparent communication and dedicated client service throughout.</p>
+                        <a class="btn btn-light rounded-pill mt-auto" href="{{ route('contactus') }}" style="font-weight: 600;">Contact Us<i class="fas fa-arrow-right ms-2"></i></a>
                     </div>
                 </div>
             </div>
         </div>
     </div>
 </div>
+
+<style>
+.feature-item {
+    position: relative;
+    overflow: hidden;
+}
+
+.feature-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    transition: left 0.5s ease;
+}
+
+.feature-item:hover::before {
+    left: 100%;
+}
+
+.feature-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2) !important;
+}
+
+.feature-icon {
+    animation: iconFloat 3s ease-in-out infinite;
+}
+
+@keyframes iconFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.feature-item .btn {
+    transition: all 0.3s ease;
+}
+
+.feature-item:hover .btn {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .feature-icon i {
+        font-size: 3rem !important;
+    }
+
+    .feature-item h5 {
+        font-size: 1.1rem;
+    }
+
+    .feature-item p {
+        font-size: 0.9rem;
+    }
+}
+</style>
 <!-- Features End -->
 
-@include('partials.testimonials')
+{{-- @include('partials.testimonials') --}}
 
 @endsection
